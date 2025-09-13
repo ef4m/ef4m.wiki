@@ -1,4 +1,6 @@
 # course_completion_block_enhancement
+**Tested on Moodle versions:** 4.5
+
 **Applied on core Moodle functionality?** Yes
 
 **Plugin required:** N/A
