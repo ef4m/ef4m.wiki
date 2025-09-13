@@ -1,4 +1,6 @@
 # mod_choicegroup_search
+**Tested on Moodle versions:** 4.5
+
 **Applied on core Moodle functionality?** No
 
 **Plugin required:** mod_choicegroup 
